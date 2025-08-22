@@ -1,0 +1,373 @@
+2025-08-05 11:55:27,220 - __main__ - INFO - ============================================================
+2025-08-05 11:55:27,222 - __main__ - INFO - ============================================================
+2025-08-05 11:55:27,223 - __main__ - INFO - Total Tests: 5
+2025-08-05 11:55:27,223 - __main__ - INFO - Passed: 3
+2025-08-05 11:55:27,223 - __main__ - INFO - Failed: 2
+2025-08-05 11:55:27,223 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 11:55:27,223 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 11:55:27,223 - __main__ - INFO - ============================================================
+2025-08-05 12:01:37,609 - __main__ - INFO - ============================================================
+2025-08-05 12:01:37,610 - __main__ - INFO - ============================================================
+2025-08-05 12:01:37,610 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:01:37,610 - __main__ - INFO - Passed: 3
+2025-08-05 12:01:37,611 - __main__ - INFO - Failed: 2
+2025-08-05 12:01:37,611 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:01:37,611 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:01:37,611 - __main__ - INFO - ============================================================
+2025-08-05 12:02:40,408 - __main__ - INFO - ============================================================
+2025-08-05 12:02:40,410 - __main__ - INFO - ============================================================
+2025-08-05 12:02:40,410 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:02:40,410 - __main__ - INFO - Passed: 3
+2025-08-05 12:02:40,410 - __main__ - INFO - Failed: 2
+2025-08-05 12:02:40,410 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:02:40,410 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:02:40,410 - __main__ - INFO - ============================================================
+2025-08-05 12:03:57,666 - __main__ - INFO - ============================================================
+2025-08-05 12:03:57,667 - __main__ - INFO - ============================================================
+2025-08-05 12:03:57,667 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:03:57,668 - __main__ - INFO - Passed: 3
+2025-08-05 12:03:57,668 - __main__ - INFO - Failed: 2
+2025-08-05 12:03:57,668 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:03:57,668 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:03:57,668 - __main__ - INFO - ============================================================
+2025-08-05 12:06:36,304 - __main__ - INFO - ============================================================
+2025-08-05 12:06:36,306 - __main__ - INFO - ============================================================
+2025-08-05 12:06:36,306 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:06:36,306 - __main__ - INFO - Passed: 3
+2025-08-05 12:06:36,306 - __main__ - INFO - Failed: 2
+2025-08-05 12:06:36,306 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:06:36,306 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:06:36,306 - __main__ - INFO - ============================================================
+2025-08-05 12:11:52,111 - __main__ - INFO - ============================================================
+2025-08-05 12:11:52,112 - __main__ - INFO - ============================================================
+2025-08-05 12:11:52,112 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:11:52,112 - __main__ - INFO - Passed: 3
+2025-08-05 12:11:52,112 - __main__ - INFO - Failed: 2
+2025-08-05 12:11:52,113 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:11:52,113 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:11:52,113 - __main__ - INFO - ============================================================
+2025-08-05 12:16:02,245 - __main__ - INFO - Starting Quantum Legal Integration Testing
+2025-08-05 12:16:02,249 - __main__ - INFO - Testing legalQuantum.py Standalone Functionality
+2025-08-05 12:16:02,267 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:16:02,267 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:16:02,268 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:16:02,268 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:16:02,268 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:16:02,269 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:16:02,269 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:16:02,269 - __main__ - INFO - PASSED: legalquantum_standalone
+2025-08-05 12:16:02,269 - __main__ - INFO - Testing Quantum Legal System Initialization
+2025-08-05 12:16:02,307 - __main__ - ERROR - FAILED: quantum_legal_system_initialization - Initialization error: No module named 'learning.legal_experience_memory_system'
+2025-08-05 12:16:02,307 - __main__ - INFO - Testing Quantum Legal Analysis Execution
+2025-08-05 12:16:02,307 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:16:02,307 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:16:02,308 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:16:02,309 - legalQuantum - INFO - Executing Quantum Compliance Analysis
+2025-08-05 12:16:02,309 - legalQuantum - INFO - Executing Quantum Decision Optimization
+2025-08-05 12:16:02,309 - __main__ - INFO - PASSED: quantum_legal_analysis_execution
+2025-08-05 12:16:02,309 - __main__ - INFO - Testing Georgia Super Lawyer AI Quantum Integration
+2025-08-05 12:16:02,340 - __main__ - ERROR - FAILED: georgia_super_lawyer_quantum_integration - Integration error: No module named 'resource'
+2025-08-05 12:16:02,340 - __main__ - INFO - Demonstrating Quantum Legal Capabilities
+2025-08-05 12:16:02,340 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:16:02,340 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:16:02,341 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:16:02,341 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:16:02,341 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:16:02,341 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:16:02,341 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:16:02,341 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:16:02,341 - __main__ - INFO - PASSED: quantum_legal_capabilities_demonstration
+2025-08-05 12:16:02,342 - __main__ - INFO - Generating Quantum Legal Integration Test Report
+2025-08-05 12:16:02,342 - __main__ - INFO - ============================================================
+2025-08-05 12:16:02,342 - __main__ - INFO - QUANTUM LEGAL INTEGRATION TEST RESULTS
+2025-08-05 12:16:02,342 - __main__ - INFO - ============================================================
+2025-08-05 12:16:02,342 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:16:02,342 - __main__ - INFO - Passed: 3
+2025-08-05 12:16:02,342 - __main__ - INFO - Failed: 2
+2025-08-05 12:16:02,342 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:16:02,343 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:16:02,343 - __main__ - INFO - ============================================================
+2025-08-05 12:16:02,343 - __main__ - WARNING - Some quantum legal integration tests failed
+2025-08-05 12:16:02,343 - __main__ - INFO - Partial integration achieved - review failed tests
+2025-08-05 12:16:02,343 - __main__ - INFO - Quantum Legal Integration Testing Complete
+2025-08-05 12:18:16,220 - __main__ - INFO - Starting Quantum Legal Integration Testing
+2025-08-05 12:18:16,221 - __main__ - INFO - Starting Quantum Legal Integration Test Suite
+2025-08-05 12:18:16,221 - __main__ - INFO - Testing legalQuantum.py Standalone Functionality
+2025-08-05 12:18:16,235 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:18:16,235 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:18:16,236 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:18:16,236 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:18:16,236 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:18:16,236 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:18:16,236 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:18:16,236 - __main__ - INFO - PASSED: legalquantum_standalone
+2025-08-05 12:18:16,236 - __main__ - INFO - Testing Quantum Legal System Initialization
+2025-08-05 12:18:16,269 - __main__ - ERROR - FAILED: quantum_legal_system_initialization - Initialization error: No module named 'learning.client_interaction_learning_system'
+2025-08-05 12:18:16,270 - __main__ - INFO - Testing Quantum Legal Analysis Execution
+2025-08-05 12:18:16,270 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:18:16,270 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Quantum Compliance Analysis
+2025-08-05 12:18:16,271 - legalQuantum - INFO - Executing Quantum Decision Optimization
+2025-08-05 12:18:16,271 - __main__ - INFO - PASSED: quantum_legal_analysis_execution
+2025-08-05 12:18:16,271 - __main__ - INFO - Testing Georgia Super Lawyer AI Quantum Integration
+2025-08-05 12:18:16,711 - lawyergamastery - INFO - Initializing Georgia Super Lawyer AI System
+2025-08-05 12:18:16,712 - core.agent - INFO - RIPITUP Agent a2a1308e-0d26-45d0-9fe3-f49563af3395 initialized
+2025-08-05 12:18:16,726 - memory.memory_system - INFO - Memory system initialized
+2025-08-05 12:18:16,726 - reasoning.planning_engine - INFO - Planning & Reasoning Engine initialized
+2025-08-05 12:18:16,727 - georgia_filing_system - INFO - Mapping Georgia county recording systems
+2025-08-05 12:18:16,727 - georgia_filing_system - INFO - Mapped 40 Georgia county recording systems
+2025-08-05 12:18:16,727 - georgia_filing_system - INFO - Establishing Georgia state filing integrations
+2025-08-05 12:18:16,727 - georgia_filing_system - INFO - Established 7 Georgia state filing integrations
+2025-08-05 12:18:16,727 - georgia_filing_system - INFO - Initializing API credentials
+2025-08-05 12:18:16,727 - georgia_filing_system - INFO - API credentials initialized
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Defining required API credentials for Georgia
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Required API credentials defined for Georgia filing systems
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Checking credential status
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Credential status checked - Overall: incomplete
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Mapping Georgia county recording systems
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Mapped 40 Georgia county recording systems
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Establishing Georgia state filing integrations
+2025-08-05 12:18:16,728 - georgia_filing_system - INFO - Established 7 Georgia state filing integrations
+2025-08-05 12:18:16,729 - georgia_filing_system - INFO - Initializing API credentials
+2025-08-05 12:18:16,729 - georgia_filing_system - INFO - API credentials initialized
+2025-08-05 12:18:16,729 - georgia_filing_system - INFO - Defining required API credentials for Georgia
+2025-08-05 12:18:16,729 - georgia_filing_system - INFO - Required API credentials defined for Georgia filing systems
+2025-08-05 12:18:16,729 - georgia_filing_system - INFO - Checking credential status
+2025-08-05 12:18:16,729 - georgia_filing_system - INFO - Credential status checked - Overall: incomplete
+2025-08-05 12:18:16,730 - lawyergamastery - INFO - Georgia Super Lawyer AI System components initialized
+2025-08-05 12:18:16,730 - lawyergamastery - INFO - Starting comprehensive system initialization
+2025-08-05 12:18:16,730 - lawyergamastery - INFO - Loading Georgia legal knowledge base
+2025-08-05 12:18:16,730 - lawyergamastery - ERROR - System initialization failed: 'GeorgiaLegalAuthority' object has no attribute 'establish_georgia_legal_hierarchy'
+2025-08-05 12:18:16,731 - lawyergamastery - INFO - Processing legal request: complex_business_litigation
+2025-08-05 12:18:16,731 - lawyergamastery - INFO - Analyzing legal request
+2025-08-05 12:18:16,731 - lawyergamastery - INFO - Applying Georgia-specific knowledge
+2025-08-05 12:18:16,731 - lawyergamastery - INFO - Generating legal strategy
+2025-08-05 12:18:16,731 - lawyergamastery - ERROR - Error processing legal request: 'GeorgiaSuperLawyerAI' object has no attribute 'determine_overall_approach'
+2025-08-05 12:18:16,731 - __main__ - ERROR - FAILED: georgia_super_lawyer_quantum_integration - Legal request processing failed: Error processing legal request: 'GeorgiaSuperLawyerAI' object has no attribute 'determine_overall_approach'
+2025-08-05 12:18:16,731 - __main__ - INFO - Demonstrating Quantum Legal Capabilities
+2025-08-05 12:18:16,731 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:18:16,731 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:18:16,733 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:18:16,733 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:18:16,733 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:18:16,734 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:18:16,734 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:18:16,734 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:18:16,734 - __main__ - INFO - PASSED: quantum_legal_capabilities_demonstration
+2025-08-05 12:18:16,734 - __main__ - INFO - Generating Quantum Legal Integration Test Report
+2025-08-05 12:18:16,735 - __main__ - INFO - ============================================================
+2025-08-05 12:18:16,735 - __main__ - INFO - QUANTUM LEGAL INTEGRATION TEST RESULTS
+2025-08-05 12:18:16,735 - __main__ - INFO - ============================================================
+2025-08-05 12:18:16,735 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:18:16,735 - __main__ - INFO - Passed: 3
+2025-08-05 12:18:16,735 - __main__ - INFO - Failed: 2
+2025-08-05 12:18:16,735 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:18:16,735 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:18:16,736 - __main__ - INFO - ============================================================
+2025-08-05 12:18:16,736 - __main__ - WARNING - Some quantum legal integration tests failed
+2025-08-05 12:18:16,736 - __main__ - INFO - Partial integration achieved - review failed tests
+2025-08-05 12:18:16,736 - __main__ - INFO - Quantum Legal Integration Testing Complete
+2025-08-05 12:21:52,968 - __main__ - INFO - Starting Quantum Legal Integration Testing
+2025-08-05 12:21:52,968 - __main__ - INFO - Starting Quantum Legal Integration Test Suite
+2025-08-05 12:21:52,968 - __main__ - INFO - Testing legalQuantum.py Standalone Functionality
+2025-08-05 12:21:52,981 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:21:52,981 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:21:52,982 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:21:52,982 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:21:52,982 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:21:52,982 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:21:52,983 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:21:52,983 - __main__ - INFO - PASSED: legalquantum_standalone
+2025-08-05 12:21:52,983 - __main__ - INFO - Testing Quantum Legal System Initialization
+2025-08-05 12:21:53,023 - __main__ - ERROR - FAILED: quantum_legal_system_initialization - Initialization error: No module named 'learning.continuous_knowledge_validator'
+2025-08-05 12:21:53,024 - __main__ - INFO - Testing Quantum Legal Analysis Execution
+2025-08-05 12:21:53,024 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:21:53,024 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:21:53,024 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Quantum Compliance Analysis
+2025-08-05 12:21:53,025 - legalQuantum - INFO - Executing Quantum Decision Optimization
+2025-08-05 12:21:53,025 - __main__ - INFO - PASSED: quantum_legal_analysis_execution
+2025-08-05 12:21:53,025 - __main__ - INFO - Testing Georgia Super Lawyer AI Quantum Integration
+2025-08-05 12:21:53,192 - lawyergamastery - INFO - Initializing Georgia Super Lawyer AI System
+2025-08-05 12:21:53,193 - core.agent - INFO - RIPITUP Agent 96104af1-a95b-458b-9901-4a67eedf118d initialized
+2025-08-05 12:21:53,194 - memory.memory_system - INFO - Memory system initialized
+2025-08-05 12:21:53,194 - reasoning.planning_engine - INFO - Planning & Reasoning Engine initialized
+2025-08-05 12:21:53,194 - georgia_filing_system - INFO - Mapping Georgia county recording systems
+2025-08-05 12:21:53,194 - georgia_filing_system - INFO - Mapped 40 Georgia county recording systems
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Establishing Georgia state filing integrations
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Established 7 Georgia state filing integrations
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Initializing API credentials
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - API credentials initialized
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Defining required API credentials for Georgia
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Required API credentials defined for Georgia filing systems
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Checking credential status
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Credential status checked - Overall: incomplete
+2025-08-05 12:21:53,195 - georgia_filing_system - INFO - Mapping Georgia county recording systems
+2025-08-05 12:21:53,196 - georgia_filing_system - INFO - Mapped 40 Georgia county recording systems
+2025-08-05 12:21:53,196 - georgia_filing_system - INFO - Establishing Georgia state filing integrations
+2025-08-05 12:21:53,196 - georgia_filing_system - INFO - Established 7 Georgia state filing integrations
+2025-08-05 12:21:53,196 - georgia_filing_system - INFO - Initializing API credentials
+2025-08-05 12:21:53,197 - georgia_filing_system - INFO - API credentials initialized
+2025-08-05 12:21:53,197 - georgia_filing_system - INFO - Defining required API credentials for Georgia
+2025-08-05 12:21:53,197 - georgia_filing_system - INFO - Required API credentials defined for Georgia filing systems
+2025-08-05 12:21:53,197 - georgia_filing_system - INFO - Checking credential status
+2025-08-05 12:21:53,197 - georgia_filing_system - INFO - Credential status checked - Overall: incomplete
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Georgia Super Lawyer AI System components initialized
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Starting comprehensive system initialization
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Loading Georgia legal knowledge base
+2025-08-05 12:21:53,197 - lawyergamastery - ERROR - System initialization failed: 'GeorgiaLegalAuthority' object has no attribute 'establish_georgia_legal_hierarchy'
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Processing legal request: complex_business_litigation
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Analyzing legal request
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Applying Georgia-specific knowledge
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Generating legal strategy
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Determining overall legal approach
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Developing Georgia-specific strategy
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Developing timeline strategy
+2025-08-05 12:21:53,197 - lawyergamastery - INFO - Developing risk mitigation strategy
+2025-08-05 12:21:53,198 - lawyergamastery - INFO - Developing cost optimization strategy
+2025-08-05 12:21:53,198 - lawyergamastery - INFO - Developing client communication plan
+2025-08-05 12:21:53,198 - lawyergamastery - INFO - Executing legal tasks
+2025-08-05 12:21:53,198 - lawyergamastery - INFO - Validating execution results
+2025-08-05 12:21:53,198 - lawyergamastery - ERROR - Error processing legal request: 'GeorgiaSuperLawyerAI' object has no attribute 'validate_legal_accuracy'
+2025-08-05 12:21:53,198 - __main__ - ERROR - FAILED: georgia_super_lawyer_quantum_integration - Legal request processing failed: Error processing legal request: 'GeorgiaSuperLawyerAI' object has no attribute 'validate_legal_accuracy'
+2025-08-05 12:21:53,199 - __main__ - INFO - Demonstrating Quantum Legal Capabilities
+2025-08-05 12:21:53,199 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:21:53,199 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:21:53,199 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:21:53,199 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:21:53,200 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:21:53,200 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:21:53,200 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:21:53,200 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:21:53,200 - __main__ - INFO - PASSED: quantum_legal_capabilities_demonstration
+2025-08-05 12:21:53,200 - __main__ - INFO - Generating Quantum Legal Integration Test Report
+2025-08-05 12:21:53,201 - __main__ - INFO - ============================================================
+2025-08-05 12:21:53,201 - __main__ - INFO - QUANTUM LEGAL INTEGRATION TEST RESULTS
+2025-08-05 12:21:53,201 - __main__ - INFO - ============================================================
+2025-08-05 12:21:53,201 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:21:53,201 - __main__ - INFO - Passed: 3
+2025-08-05 12:21:53,201 - __main__ - INFO - Failed: 2
+2025-08-05 12:21:53,201 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:21:53,201 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:21:53,201 - __main__ - INFO - ============================================================
+2025-08-05 12:21:53,202 - __main__ - WARNING - Some quantum legal integration tests failed
+2025-08-05 12:21:53,202 - __main__ - INFO - Partial integration achieved - review failed tests
+2025-08-05 12:21:53,202 - __main__ - INFO - Quantum Legal Integration Testing Complete
+2025-08-05 12:26:30,978 - __main__ - INFO - Starting Quantum Legal Integration Testing
+2025-08-05 12:26:30,979 - __main__ - INFO - Starting Quantum Legal Integration Test Suite
+2025-08-05 12:26:30,979 - __main__ - INFO - Testing legalQuantum.py Standalone Functionality
+2025-08-05 12:26:31,004 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:26:31,005 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:26:31,006 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:26:31,007 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:26:31,007 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:26:31,007 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:26:31,007 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:26:31,007 - __main__ - INFO - PASSED: legalquantum_standalone
+2025-08-05 12:26:31,007 - __main__ - INFO - Testing Quantum Legal System Initialization
+2025-08-05 12:26:31,071 - __main__ - ERROR - FAILED: quantum_legal_system_initialization - Initialization error: No module named 'learning.learning_effectiveness_monitor'
+2025-08-05 12:26:31,072 - __main__ - INFO - Testing Quantum Legal Analysis Execution
+2025-08-05 12:26:31,072 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:26:31,072 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:26:31,073 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:26:31,073 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:26:31,073 - legalQuantum - INFO - Executing Comprehensive Quantum Legal Analysis
+2025-08-05 12:26:31,074 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:26:31,074 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:26:31,074 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:26:31,074 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:26:31,074 - legalQuantum - INFO - Executing Quantum Compliance Analysis
+2025-08-05 12:26:31,074 - legalQuantum - INFO - Executing Quantum Decision Optimization
+2025-08-05 12:26:31,074 - __main__ - INFO - PASSED: quantum_legal_analysis_execution
+2025-08-05 12:26:31,074 - __main__ - INFO - Testing Georgia Super Lawyer AI Quantum Integration
+2025-08-05 12:26:31,270 - lawyergamastery - INFO - Initializing Georgia Super Lawyer AI System
+2025-08-05 12:26:31,271 - core.agent - INFO - RIPITUP Agent 6f565137-4313-41cd-8ced-ad98e30b73c2 initialized
+2025-08-05 12:26:31,272 - memory.memory_system - INFO - Memory system initialized
+2025-08-05 12:26:31,272 - reasoning.planning_engine - INFO - Planning & Reasoning Engine initialized
+2025-08-05 12:26:31,272 - georgia_filing_system - INFO - Mapping Georgia county recording systems
+2025-08-05 12:26:31,272 - georgia_filing_system - INFO - Mapped 40 Georgia county recording systems
+2025-08-05 12:26:31,272 - georgia_filing_system - INFO - Establishing Georgia state filing integrations
+2025-08-05 12:26:31,272 - georgia_filing_system - INFO - Established 7 Georgia state filing integrations
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Initializing API credentials
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - API credentials initialized
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Defining required API credentials for Georgia
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Required API credentials defined for Georgia filing systems
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Checking credential status
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Credential status checked - Overall: incomplete
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Mapping Georgia county recording systems
+2025-08-05 12:26:31,273 - georgia_filing_system - INFO - Mapped 40 Georgia county recording systems
+2025-08-05 12:26:31,274 - georgia_filing_system - INFO - Establishing Georgia state filing integrations
+2025-08-05 12:26:31,274 - georgia_filing_system - INFO - Established 7 Georgia state filing integrations
+2025-08-05 12:26:31,274 - georgia_filing_system - INFO - Initializing API credentials
+2025-08-05 12:26:31,274 - georgia_filing_system - INFO - API credentials initialized
+2025-08-05 12:26:31,275 - georgia_filing_system - INFO - Defining required API credentials for Georgia
+2025-08-05 12:26:31,275 - georgia_filing_system - INFO - Required API credentials defined for Georgia filing systems
+2025-08-05 12:26:31,275 - georgia_filing_system - INFO - Checking credential status
+2025-08-05 12:26:31,275 - georgia_filing_system - INFO - Credential status checked - Overall: incomplete
+2025-08-05 12:26:31,276 - lawyergamastery - INFO - Georgia Super Lawyer AI System components initialized
+2025-08-05 12:26:31,276 - lawyergamastery - INFO - Starting comprehensive system initialization
+2025-08-05 12:26:31,276 - lawyergamastery - INFO - Loading Georgia legal knowledge base
+2025-08-05 12:26:31,276 - georgia_law.georgia_legal_authority - INFO - Establishing Georgia legal hierarchy
+2025-08-05 12:26:31,276 - lawyergamastery - ERROR - System initialization failed: 'GeorgiaLegalAuthority' object has no attribute 'map_superior_court_circuits'
+2025-08-05 12:26:31,276 - lawyergamastery - INFO - Processing legal request: complex_business_litigation
+2025-08-05 12:26:31,276 - lawyergamastery - INFO - Analyzing legal request
+2025-08-05 12:26:31,276 - lawyergamastery - INFO - Applying Georgia-specific knowledge
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Generating legal strategy
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Determining overall legal approach
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Developing Georgia-specific strategy
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Developing timeline strategy
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Developing risk mitigation strategy
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Developing cost optimization strategy
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Developing client communication plan
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Executing legal tasks
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Validating execution results
+2025-08-05 12:26:31,277 - lawyergamastery - INFO - Validating legal accuracy
+2025-08-05 12:26:31,278 - lawyergamastery - INFO - Validating Georgia compliance
+2025-08-05 12:26:31,278 - lawyergamastery - INFO - Validating ethical compliance
+2025-08-05 12:26:31,278 - lawyergamastery - INFO - Validating execution quality
+2025-08-05 12:26:31,278 - lawyergamastery - INFO - Assessing execution risks
+2025-08-05 12:26:31,278 - lawyergamastery - INFO - Generating deliverables
+2025-08-05 12:26:31,278 - lawyergamastery - ERROR - Error processing legal request: 'GeorgiaSuperLawyerAI' object has no attribute 'generate_executive_summary'
+2025-08-05 12:26:31,278 - __main__ - ERROR - FAILED: georgia_super_lawyer_quantum_integration - Legal request processing failed: Error processing legal request: 'GeorgiaSuperLawyerAI' object has no attribute 'generate_executive_summary'
+2025-08-05 12:26:31,279 - __main__ - INFO - Demonstrating Quantum Legal Capabilities
+2025-08-05 12:26:31,279 - legalQuantum - INFO - Initializing Quantum Legal Mastery System
+2025-08-05 12:26:31,279 - legalQuantum - INFO - Initializing Quantum Legal Database
+2025-08-05 12:26:31,280 - legalQuantum - INFO - Quantum Legal Database initialized successfully
+2025-08-05 12:26:31,280 - legalQuantum - INFO - Quantum Legal Mastery System initialized successfully
+2025-08-05 12:26:31,280 - legalQuantum - INFO - Executing Quantum Contract Analysis
+2025-08-05 12:26:31,280 - legalQuantum - INFO - Executing Quantum Litigation Strategy Optimization
+2025-08-05 12:26:31,280 - legalQuantum - INFO - Executing Quantum Evidence Analysis
+2025-08-05 12:26:31,281 - legalQuantum - INFO - Executing Quantum Financial Analysis
+2025-08-05 12:26:31,281 - __main__ - INFO - PASSED: quantum_legal_capabilities_demonstration
+2025-08-05 12:26:31,281 - __main__ - INFO - Generating Quantum Legal Integration Test Report
+2025-08-05 12:26:31,281 - __main__ - INFO - ============================================================
+2025-08-05 12:26:31,281 - __main__ - INFO - QUANTUM LEGAL INTEGRATION TEST RESULTS
+2025-08-05 12:26:31,281 - __main__ - INFO - ============================================================
+2025-08-05 12:26:31,281 - __main__ - INFO - Total Tests: 5
+2025-08-05 12:26:31,281 - __main__ - INFO - Passed: 3
+2025-08-05 12:26:31,282 - __main__ - INFO - Failed: 2
+2025-08-05 12:26:31,282 - __main__ - INFO - Success Rate: 60.0%
+2025-08-05 12:26:31,282 - __main__ - INFO - Integration Status: PARTIAL_SUCCESS
+2025-08-05 12:26:31,282 - __main__ - INFO - ============================================================
+2025-08-05 12:26:31,282 - __main__ - WARNING - Some quantum legal integration tests failed
+2025-08-05 12:26:31,282 - __main__ - INFO - Partial integration achieved - review failed tests
+2025-08-05 12:26:31,282 - __main__ - INFO - Quantum Legal Integration Testing Complete
